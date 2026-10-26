@@ -2537,6 +2537,8 @@ A2A supports three interaction modes:
 - **Streaming (SSE):** For long-running tasks where partial results stream back.
 - **Asynchronous push notifications:** For tasks that take minutes or hours and call us back when done.
 
+We have a detailed blog on [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a) that explains this in depth.
+
 ### How MCP and A2A fit together
 
 This is the question that comes up most often, so let's address it.
@@ -3978,7 +3980,7 @@ This is everything we need to design real AI systems from scratch.
 - **[AI Agent Memory](https://outcomeschool.com/blog/ai-agent-memory):** AI Agent Memory is the system that lets a stateless LLM act like it remembers across turns, sessions, and users.
 - **[Multi-Agent System](https://outcomeschool.com/blog/multi-agent-systems):** A Multi-Agent System is a group of LLM-driven agents, each with its own role, that work together on a shared task.
 - **[AI SubAgent](https://outcomeschool.com/blog/ai-subagents):** An AI SubAgent is a smaller, specialized agent that works under a main agent to handle a specific part of a larger task.
-- **A2A (Agent2Agent Protocol):** A2A is an open standard for one agent to talk to another agent, even if they are built by different teams or vendors.
+- **[A2A (Agent2Agent Protocol)](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a):** A2A is an open standard for one agent to talk to another agent, even if they are built by different teams or vendors.
 - **[Voice AI Agent](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent):** A Voice AI Agent is a software program that we can talk to using our voice, and it talks back to us, just like a phone call with a human.
 - **[LLM Guardrails](https://outcomeschool.com/blog/how-do-llm-guardrails-work):** LLM guardrails are safety checks that sit around an LLM to control what goes in and what comes out.
 - **[Prompt Injection](https://outcomeschool.com/blog/prompt-injection-in-llms):** Prompt Injection is an attack where someone slips their own instructions into the text that an AI application sends to the model, so that the model follows the attacker's instructions instead of the developer's instructions.
