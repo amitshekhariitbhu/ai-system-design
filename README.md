@@ -1828,7 +1828,7 @@ Now, let's pick the right embedding model. We have a detailed blog on [How does 
 
 A useful trick worth knowing. **Matryoshka embeddings** are trained so that we can truncate them to a smaller dimension without retraining. So we can store the full 3072-dimensional embedding once, but at query time use only the first 256 or 512 dimensions for a fast first-pass search, and then re-rank with the full vector.
 
-This gives us a memory-vs-quality knob without having to maintain two embedding models. OpenAI text-embedding-3 and Cohere both support this.
+This gives us a memory-vs-quality knob without having to maintain two embedding models. OpenAI text-embedding-3 and Cohere both support this. We have a detailed blog on [How does Matryoshka Representation Learning work?](https://outcomeschool.com/blog/matryoshka-representation-learning)
 
 A good rule: pick the embedding model based on the task type, the language, the budget, and the privacy needs. Switching the embedding model means re-embedding everything, so this decision has gravity.
 
