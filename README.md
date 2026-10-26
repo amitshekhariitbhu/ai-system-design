@@ -1114,7 +1114,7 @@ Comparing the query with every single stored vector one by one is exact, but far
 
 Now, let's understand the different types of vector indexes. There are four indexes that come up again and again. Each one has a sweet spot based on dataset size and memory budget.
 
-- **HNSW (Hierarchical Navigable Small World):** Builds a graph and walks it greedily to find nearest neighbors. Fast, accurate, easy to use. Default choice for most teams. Works great when the index fits in RAM (typically up to ~100 million vectors).
+- **[HNSW (Hierarchical Navigable Small World)](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw):** Builds a graph and walks it greedily to find nearest neighbors. Fast, accurate, easy to use. Default choice for most teams. Works great when the index fits in RAM (typically up to ~100 million vectors).
 - **IVF (Inverted File Index):** Clusters vectors and only searches the most relevant clusters. Good when memory is tight. Often combined with **PQ (Product Quantization)** to compress vectors. We trade a small recall hit for big memory savings.
 - **DiskANN:** Designed for the case where the index does not fit in RAM. Stores the graph on disk in a way that minimizes random reads. Good for large datasets on a single machine with SSDs.
 - **ScaNN (from Google):** Used at billion-vector scale. Combines quantization (compressing vectors to use less memory) with a smart clustering trick that focuses on the directions that matter most for similarity, giving high recall at huge scale.
@@ -3930,6 +3930,7 @@ This is everything we need to design real AI systems from scratch.
 - **[Embedding](https://outcomeschool.com/blog/what-are-embeddings):** An embedding is a list of numbers that captures the meaning of a piece of text, so that similar things sit close together.
 - **[Vector Database](https://outcomeschool.com/blog/how-does-a-vector-database-work):** A Vector Database is a database built to store embeddings and find the most similar ones to a given query very fast.
 - **[ANN Search](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work):** Approximate Nearest Neighbor search finds vectors that are almost certainly the closest to a query without comparing it with every stored vector.
+- **[HNSW](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw):** HNSW (Hierarchical Navigable Small World) is a multi-layer graph where the top layers have few nodes with long jumps and the bottom layer has all nodes with short, local connections, so a search can jump from far to near to find the closest vectors fast.
 - **[RAG (Retrieval-Augmented Generation)](https://outcomeschool.com/blog/how-does-hyde-work):** RAG is a way to make an AI model answer using our own documents instead of only using what it already knows.
 - **[Chunk](https://outcomeschool.com/blog/chunking-strategies-for-rag):** A chunk is a small piece of text that we cut out from a bigger document.
 - **[Hybrid Search](https://outcomeschool.com/blog/how-does-hybrid-search-work):** Hybrid Search is a technique that combines keyword search and semantic search, and merges their results into one final ranked list.
