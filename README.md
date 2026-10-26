@@ -2747,6 +2747,8 @@ We have a detailed blog on [What is a Spoken Language Model?](https://outcomesch
 
 We have a detailed blog on [Why do speech LLMs lose reasoning ability compared to text LLMs?](https://outcomeschool.com/blog/speech-llm-reasoning-gap) that explains why a speech model often reasons worse than a text LLM on the same question, and how modern speech models fix this.
 
+We have a detailed blog on [Why do low frame-rate codecs make speech LLMs faster?](https://outcomeschool.com/blog/low-frame-rate-codecs) that explains how a codec with fewer frames per second turns every second of speech into far fewer tokens, so the speech model has fewer steps to generate, less attention work, and a smaller KV Cache.
+
 We have a detailed blog on [How do half-duplex and full-duplex voice agents differ?](https://outcomeschool.com/blog/half-duplex-vs-full-duplex-voice-agents) that explains how a full-duplex model listens and speaks at the same time, and how it compares with a turn-by-turn agent that uses barge-in.
 
 We have a complete end-to-end design, with estimation, architecture, turn detection, telephony, scaling, and edge cases, in our detailed blog on [how to Design a Real-Time Voice AI Agent](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent).
