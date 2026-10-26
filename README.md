@@ -3056,6 +3056,8 @@ Without evals, we are flying blind. A change that "feels" better can actually ma
 
 Tools: OpenAI Evals, Promptfoo, Braintrust, Ragas (specifically for RAG).
 
+For a RAG system, we evaluate the retrieval part and the generation part separately: did we find the right chunks, and did the LLM write a faithful and correct answer from them. We have a detailed blog on [How do you evaluate a RAG system?](https://outcomeschool.com/blog/rag-evaluation) that explains the metrics step by step.
+
 ### LLM as a Judge
 
 Human eval is the most reliable, but it is slow and expensive. Exact match does not work for open-ended answers like a summary or a support reply. So, here comes [**LLM as a Judge**](https://outcomeschool.com/blog/llm-as-a-judge) to the rescue. **LLM as a Judge is a technique where we use a large language model to evaluate the output of another large language model.**
