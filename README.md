@@ -2573,7 +2573,7 @@ Examples:
 
 - ChatGPT can look at an image and describe it.
 - Whisper can take audio and transcribe it.
-- Veo and Sora can take text and generate video.
+- Veo and Sora can take text and [generate video](https://outcomeschool.com/blog/text-to-video-generation).
 - GPT-5.5 can take a screenshot of a webpage and write code for it.
 
 In a multimodal system, the system design has a few extra concerns.
