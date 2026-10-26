@@ -2769,7 +2769,7 @@ Why run on the device:
 The catch:
 
 - Edge devices have very little memory and compute. We use [Small Language Models (SLMs)](https://outcomeschool.com/blog/small-language-models-slms) of 1B to 8B parameters, heavily [quantized](https://outcomeschool.com/blog/how-does-model-quantization-work) to 4-bit or even 2-bit, and often trained with [Knowledge Distillation](https://outcomeschool.com/blog/how-does-knowledge-distillation-work) from a bigger model.
-- Battery life is a real constraint.
+- Battery life is a real constraint. This is why phones and laptops run these models on an NPU, a special chip built to run AI tasks very fast using very little power. We have a detailed blog on [How does an NPU work?](https://outcomeschool.com/blog/neural-processing-unit-npu) that explains how it works.
 - Updates have to be pushed through app updates instead of model rollouts on a server.
 
 A common pattern is **hybrid AI**: the small on-device model handles easy and private requests, and falls back to a cloud model for hard or non-private requests. This is exactly how Apple Intelligence is designed.
