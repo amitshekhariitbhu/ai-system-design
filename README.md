@@ -2576,6 +2576,8 @@ Examples:
 - Veo and Sora can take text and [generate video](https://outcomeschool.com/blog/text-to-video-generation).
 - GPT-5.5 can take a screenshot of a webpage and write code for it.
 
+We have a detailed blog on [How does an LLM learn to understand speech with an audio encoder and adapter?](https://outcomeschool.com/blog/audio-encoder-and-adapter) that explains how an audio encoder and an adapter turn speech into tokens that an LLM can read.
+
 In a multimodal system, the system design has a few extra concerns.
 
 ### Storage
