@@ -3354,6 +3354,7 @@ There are several ways to make the guesses:
 - **[N-gram Speculation](https://outcomeschool.com/blog/n-gram-speculation-in-llms):** No extra model at all. It guesses the next tokens by looking up the text already seen in the prompt. Great for tasks that copy a lot from the input, like code editing, summarization, and RAG.
 - **[Medusa](https://outcomeschool.com/blog/decoding-medusa):** Adds several extra heads to the big model itself, each guessing a different future token at once.
 - **[EAGLE](https://outcomeschool.com/blog/decoding-eagle):** Drafts at the feature level (the model's internal numbers) instead of the token level, which gives more accurate guesses.
+- **[Multi-Token Prediction (MTP)](https://outcomeschool.com/blog/multi-token-prediction-mtp):** The model is trained with extra heads that guess several future tokens, so at inference it can draft for itself, with no separate draft model.
 
 **Note:** Speculative decoding helps most when the GPU has spare compute, which means at low to medium batch sizes. At very high batch sizes, the GPU is already busy, and the gain gets smaller.
 
