@@ -3716,7 +3716,7 @@ We track:
 - **Quality:** Thumbs-up and thumbs-down feedback from users. Escalation rate. Faithfulness scores from sampled conversations.
 - **Errors:** API timeouts, empty responses, broken streams, retries.
 - **Cache hit rate:** Prompt cache hit rate, semantic cache hit rate.
-- **Drift:** Are user questions changing over time? Are the help center articles drifting from reality?
+- **Drift:** Are user questions changing over time? Are the help center articles drifting from reality? We have a detailed blog on [How do data drift and concept drift differ?](https://outcomeschool.com/blog/data-drift-vs-concept-drift).
 - **Tool / Retrieval health:** Is hybrid search returning relevant chunks? Is the reranker improving things?
 
 We set alerts on:
