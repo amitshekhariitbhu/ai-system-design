@@ -2768,6 +2768,8 @@ We have a detailed blog on [How do speech models predict backchannels like "mm-h
 
 We have a detailed blog on [How does GRPO reinforcement learning improve a full-duplex speech model?](https://outcomeschool.com/blog/grpo-for-full-duplex-speech-models) that explains how GRPO lets the model try a few different ways of behaving in the same conversation, scores each try with simple timing rules, and pushes the model toward speaking at the right time without damaging the words it says.
 
+We have a detailed blog on [How do you benchmark a full-duplex speech model?](https://outcomeschool.com/blog/full-duplex-model-benchmarks) that explains how recorded conversations are streamed into the model in real time, how the model's speech is recorded on its own track, and how pause handling, backchanneling, smooth turn-taking, and user interruption are each turned into numbers like the Takeover Rate and latency.
+
 We have a detailed blog on [How do you build training data for a speech-to-speech model?](https://outcomeschool.com/blog/speech-to-speech-training-data) that explains how written conversations are rewritten for speaking, turned into audio with a TTS model, checked with an ASR model and Word Error Rate, and mixed with real two-channel recordings that teach natural turn-taking.
 
 We have a complete end-to-end design, with estimation, architecture, turn detection, telephony, scaling, and edge cases, in our detailed blog on [how to Design a Real-Time Voice AI Agent](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent).
