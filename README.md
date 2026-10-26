@@ -2758,6 +2758,8 @@ We have a detailed blog on [How does a streaming codec decode audio with low lat
 
 We have a detailed blog on [How do you serve a speech LLM with low latency?](https://outcomeschool.com/blog/speech-llm-serving) that explains where the waiting time comes from in a voice conversation, how streaming the input and the output removes most of that waiting, how the server keeps the audio faster than real time with small batches, how it reuses the KV cache across turns, how it handles a user who interrupts, and which trade-offs we must accept.
 
+We have a detailed blog on [How does speculative decoding speed up speech token generation?](https://outcomeschool.com/blog/speculative-decoding-for-speech-tokens) that explains how a draft model or draft heads guess the next few speech tokens, how the main model checks all of them in one pass, and why speech needs a tolerance rule that also accepts good tokens that are not the main model's top choice.
+
 We have a detailed blog on [How do half-duplex and full-duplex voice agents differ?](https://outcomeschool.com/blog/half-duplex-vs-full-duplex-voice-agents) that explains how a full-duplex model listens and speaks at the same time, and how it compares with a turn-by-turn agent that uses barge-in.
 
 We have a detailed blog on [How does a full-duplex model learn to stay silent?](https://outcomeschool.com/blog/silence-in-full-duplex-models) that explains how silence becomes an output the model predicts at every step, how two-channel conversation data teaches it when to stay quiet, and how state tokens make the decision explicit.
