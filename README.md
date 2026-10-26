@@ -2628,6 +2628,8 @@ We have a detailed blog on [How does an ASR model produce partial and final tran
 
 We also have a detailed blog on [How does chunked attention make a speech encoder stream?](https://outcomeschool.com/blog/chunked-attention-in-speech-encoders) that explains how the encoder inside a streaming speech recognition model works on the audio chunk by chunk with an attention mask, how it caches the past chunks, and how the chunk size trades delay against accuracy.
 
+We also have a detailed blog on [How does the Token-and-Duration Transducer (TDT) speed up speech recognition?](https://outcomeschool.com/blog/token-and-duration-transducer-tdt) that explains how a Transducer-based speech recognition model predicts a token and a duration at every step, so that it can jump over several audio frames at once and turn the audio into text in far fewer steps.
+
 The transport is usually **[WebRTC](https://outcomeschool.com/blog/voice-and-video-call)** (a browser-native protocol designed for real-time audio and video), **WebSocket** (a long-lived two-way connection), or **SIP** (the standard protocol used by phone networks to set up voice calls). Plain HTTP cannot keep up.
 
 To see how these transports differ, we have a detailed blog on [How do WebRTC and WebSocket differ for voice AI agents?](https://outcomeschool.com/blog/webrtc-vs-websocket-for-voice-ai) that explains why a lost packet freezes the audio on a WebSocket, how WebRTC keeps the delay low with UDP, a jitter buffer, and echo cancellation, and when to use which one.
