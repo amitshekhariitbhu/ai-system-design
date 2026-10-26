@@ -2626,6 +2626,8 @@ In production, we use **bidirectional streaming**: STT streams text out as the u
 
 We have a detailed blog on [How does an ASR model produce partial and final transcripts?](https://outcomeschool.com/blog/partial-and-final-transcripts) that explains how a streaming ASR model sends quick partial transcripts while the user is still speaking, why those partial transcripts keep changing, how endpointing decides that a transcript is final, and how applications use both types of transcripts.
 
+We also have a detailed blog on [How does chunked attention make a speech encoder stream?](https://outcomeschool.com/blog/chunked-attention-in-speech-encoders) that explains how the encoder inside a streaming speech recognition model works on the audio chunk by chunk with an attention mask, how it caches the past chunks, and how the chunk size trades delay against accuracy.
+
 The transport is usually **[WebRTC](https://outcomeschool.com/blog/voice-and-video-call)** (a browser-native protocol designed for real-time audio and video), **WebSocket** (a long-lived two-way connection), or **SIP** (the standard protocol used by phone networks to set up voice calls). Plain HTTP cannot keep up.
 
 To see how these transports differ, we have a detailed blog on [How do WebRTC and WebSocket differ for voice AI agents?](https://outcomeschool.com/blog/webrtc-vs-websocket-for-voice-ai) that explains why a lost packet freezes the audio on a WebSocket, how WebRTC keeps the delay low with UDP, a jitter buffer, and echo cancellation, and when to use which one.
