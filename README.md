@@ -2749,6 +2749,8 @@ We have a detailed blog on [Why do speech LLMs lose reasoning ability compared t
 
 We have a detailed blog on [Why do low frame-rate codecs make speech LLMs faster?](https://outcomeschool.com/blog/low-frame-rate-codecs) that explains how a codec with fewer frames per second turns every second of speech into far fewer tokens, so the speech model has fewer steps to generate, less attention work, and a smaller KV Cache.
 
+We have a detailed blog on [How does finite scalar quantization (FSQ) work for speech tokens?](https://outcomeschool.com/blog/finite-scalar-quantization-fsq) that explains how a speech model turns each frame into one token by rounding a few numbers, with no learned codebook, as CosyVoice 2 does.
+
 We have a detailed blog on [How do half-duplex and full-duplex voice agents differ?](https://outcomeschool.com/blog/half-duplex-vs-full-duplex-voice-agents) that explains how a full-duplex model listens and speaks at the same time, and how it compares with a turn-by-turn agent that uses barge-in.
 
 We have a complete end-to-end design, with estimation, architecture, turn detection, telephony, scaling, and edge cases, in our detailed blog on [how to Design a Real-Time Voice AI Agent](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent).
