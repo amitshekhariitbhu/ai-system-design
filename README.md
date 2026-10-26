@@ -3244,7 +3244,7 @@ A bunch of GPU machines connected over a fast network. Tensor and pipeline paral
 
 ### Training Data Pipeline
 
-We collect training data, clean it, deduplicate it, and convert it into the right format. This is itself a big job. Bad data gives a bad fine-tuned model.
+We collect training data, clean it, deduplicate it, and convert it into the right format. This is itself a big job. Bad data gives a bad fine-tuned model. If we train only on data made by other AI models, the model slowly gets worse with every round. We have a detailed blog on [How does Model Collapse work?](https://outcomeschool.com/blog/model-collapse) that explains why this happens and how to prevent it.
 
 ### Experiment Tracking
 
