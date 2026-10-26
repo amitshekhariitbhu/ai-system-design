@@ -2759,6 +2759,8 @@ We have a detailed blog on [How do half-duplex and full-duplex voice agents diff
 
 We have a detailed blog on [How does a full-duplex model learn to stay silent?](https://outcomeschool.com/blog/silence-in-full-duplex-models) that explains how silence becomes an output the model predicts at every step, how two-channel conversation data teaches it when to stay quiet, and how state tokens make the decision explicit.
 
+We have a detailed blog on [How do speech models predict backchannels like "mm-hmm"?](https://outcomeschool.com/blog/backchannel-prediction) that explains how a model learns, from real two-person conversations, the short moments where a listener can say "mm-hmm" without taking the turn, and how a full-duplex model learns to produce it in its own audio stream.
+
 We have a complete end-to-end design, with estimation, architecture, turn detection, telephony, scaling, and edge cases, in our detailed blog on [how to Design a Real-Time Voice AI Agent](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent).
 
 Voice AI is showing up in more and more products in 2026, from phone bots to live meeting assistants, so the design patterns above are worth knowing.
