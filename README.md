@@ -2160,7 +2160,7 @@ Without MCP, every team writes its own tool layer. With MCP:
 
 MCP is now the default way to do tool calling in production AI systems. If we are designing a serious AI System Design problem in 2026, mentioning MCP is expected.
 
-**Note:** An MCP server is code that runs with real permissions. We must only connect to MCP servers we trust, give each server the smallest set of permissions it needs, and treat every tool result as untrusted text (we will see why in Prompt Injection).
+**Note:** An MCP server is code that runs with real permissions. We must only connect to MCP servers we trust, give each server the smallest set of permissions it needs, and treat every tool result as untrusted text (we will see why in Prompt Injection). We have a detailed blog on [How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained](https://outcomeschool.com/blog/ai-agent-security) that explains tool poisoning, sandboxing, and least privilege for agents.
 
 ## Agent Skills
 
