@@ -3371,7 +3371,7 @@ There are several ways to make the guesses:
 
 ### Test-time Compute (Inference-time Scaling)
 
-Now, let's discuss one of the biggest changes in how we make models smarter. Until 2024, the only known lever was to make the model bigger and train it longer. In 2026, we have a second lever: spend more compute _at inference time_, when the model is actually answering a question. This is called **test-time compute** or **inference-time scaling**.
+Now, let's discuss one of the biggest changes in how we make models smarter. Until 2024, the only known lever was to make the model bigger and train it longer. In 2026, we have a second lever: spend more compute _at inference time_, when the model is actually answering a question. This is called **test-time compute** or **inference-time scaling**. We have a detailed blog on [What is Test-Time Compute? How LLMs Think Longer to Get Better Answers](https://outcomeschool.com/blog/test-time-compute) that explains this step by step.
 
 [Large Reasoning Models (LRMs)](https://outcomeschool.com/blog/large-reasoning-models) like OpenAI's o1 and o3, and DeepSeek-R1, were the first to use this at scale. They generate 10x to 100x more tokens per query than a normal chat model, with most of those tokens being hidden "thinking" tokens that the model produces before it answers. The result: dramatically better quality on hard problems (math, code, science) for the same model size.
 
