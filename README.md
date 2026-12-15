@@ -1710,7 +1710,7 @@ Common usage:
 
 Tools used: AWS SQS, RabbitMQ, Apache Kafka, Redis Streams.
 
-Kafka shines when many independent consumers need to read the same stream of messages (for example, an indexing worker and an analytics worker both reading every uploaded document). SQS and RabbitMQ shine when each message should be processed by exactly one worker (a classic job queue). We pick based on the consumption pattern, not the AI part.
+Kafka shines when many independent consumers need to read the same stream of messages (for example, an indexing worker and an analytics worker both reading every uploaded document). SQS and RabbitMQ shine when each message should be processed by exactly one worker (a classic job queue). We pick based on the consumption pattern, not the AI part. We have a detailed blog on [How does Kafka work?](https://outcomeschool.com/blog/apache-kafka) that explains how Kafka works step by step.
 
 ## Rate Limiting in AI
 
