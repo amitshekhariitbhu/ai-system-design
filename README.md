@@ -2138,6 +2138,8 @@ MCP has two sides:
 
 When our agent wants to use a tool, it does not care whether the tool talks to GitHub, Slack, or a database. It just speaks MCP. The MCP server on the other side takes care of the actual integration. The problem is solved.
 
+MCP does not replace the APIs of these systems. An MCP server usually calls the normal API of the system behind the scenes. We have a detailed blog on [MCP vs API](https://outcomeschool.com/blog/mcp-vs-api) that explains this in depth.
+
 ### Why MCP matters for AI System Design
 
 Without MCP, every team writes its own tool layer. With MCP:
