@@ -2096,7 +2096,7 @@ Here, the LLM reads the `name` to identify the tool, the `description` to decide
 
 When the LLM decides to recommend a tool, it returns a structured output that names the tool and gives the arguments. Our code parses this, runs the actual search, and feeds the result back as the next message. It works perfectly.
 
-This is called [**function calling**](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms) or **tool calling**. Both names mean the same thing. It is the foundation of all agentic AI.
+This is called [**function calling**](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms) or **tool calling**. Both names mean the same thing. It is the foundation of all [agentic AI](https://outcomeschool.com/blog/agentic-ai-vs-generative-ai).
 
 **Note:** The LLM never runs the tool itself. It only returns the name of the tool and the arguments. Our code runs the tool. This is an important security boundary, because it means our code can validate every argument and refuse any action before it happens.
 
