@@ -3238,7 +3238,7 @@ Sometimes, prompting and RAG are not enough. We need to teach the model new beha
 
 For that, we [**fine-tune**](https://outcomeschool.com/blog/how-does-fine-tuning-work) the model. We take a base model (like Llama 8B) and train it further on our own data.
 
-A simple way to decide: **RAG gives the model new knowledge. Fine-tuning gives the model new behavior** (a format, a tone, a narrow skill). If the problem is "the model does not know our data", use RAG. If the problem is "the model does not behave the way we want even with good prompts", consider fine-tuning.
+A simple way to decide: **RAG gives the model new knowledge. Fine-tuning gives the model new behavior** (a format, a tone, a narrow skill). If the problem is "the model does not know our data", use RAG. If the problem is "the model does not behave the way we want even with good prompts", consider fine-tuning. We have a detailed blog on [RAG vs Fine-Tuning](https://outcomeschool.com/blog/rag-vs-fine-tuning) that explains when to use which one.
 
 Fine-tuning needs a separate infrastructure:
 
