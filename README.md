@@ -813,7 +813,7 @@ This kind of estimation is what we do in AI System Design interviews. The number
 
 ## Load Balancing for LLM Servers
 
-In regular system design, we use round-robin or least-connection algorithms to distribute requests.
+In regular system design, we use round-robin or least-connection algorithms to distribute requests. We have a detailed blog on [What is a Load Balancer and How Does It Work?](https://outcomeschool.com/blog/load-balancer) that explains these algorithms step by step.
 
 In AI, round-robin is a bad choice. Why?
 
