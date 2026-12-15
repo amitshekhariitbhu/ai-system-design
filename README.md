@@ -1842,7 +1842,7 @@ In simple words:
 
 Think of an AI Agent like a new intern on their first day. They do not do the whole job in one go. They read the task, think about what to do first, use a tool (open a file, send a message, run a query), check the result, and decide the next step. They repeat this until the job is done. An AI Agent does the same thing - just faster and without breaks.
 
-A plain LLM gives us one answer and stops. A chatbot gives many answers. An AI Agent talks **and** acts, many times, until the task is done.
+A plain LLM gives us one answer and stops. A chatbot gives many answers. An AI Agent talks **and** acts, many times, until the task is done. We have a detailed blog on [LLM vs AI Agent](https://outcomeschool.com/blog/llm-vs-ai-agent) that explains this difference step by step.
 
 ### The Five Core Parts
 
