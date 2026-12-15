@@ -1698,7 +1698,7 @@ This is the same pattern as regular async processing, but the tasks are AI tasks
 
 ## Message Queues in AI Systems
 
-Message queues are heavily used in AI for the same reasons as regular systems: decoupling, reliability, and retry.
+Message queues are heavily used in AI for the same reasons as regular systems: decoupling, reliability, and retry. A retried message can reach a worker twice, so the worker must handle it only once. We have a detailed blog on [What is Idempotency in System Design?](https://outcomeschool.com/blog/idempotency) that explains how to do this.
 
 But in AI, the messages are heavier (long prompts, large documents, audio files). And the workers are slower (LLM calls, transcription).
 
