@@ -2059,7 +2059,7 @@ Let me tabulate the differences between Loop Engineering and Graph Engineering f
 | Testing                   | Hard, because the path keeps changing | Easy, we can test one node at a time       |
 | Best for                  | Open ended and unknown tasks          | Known work with clear stages               |
 
-Frameworks like [LangGraph](https://outcomeschool.com/blog/how-does-langgraph-work) are built exactly on this idea. [LangChain](https://outcomeschool.com/blog/how-does-langchain-work) gives us the building blocks (prompts, chains, retrievers, and output parsers) to connect an LLM with our data and tools.
+Frameworks like [LangGraph](https://outcomeschool.com/blog/how-does-langgraph-work) are built exactly on this idea. [LangChain](https://outcomeschool.com/blog/how-does-langchain-work) gives us the building blocks (prompts, chains, retrievers, and output parsers) to connect an LLM with our data and tools. We have a detailed blog on [LangChain vs LangGraph vs LangSmith](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith) that explains how these tools fit together.
 
 To learn AI Agents, Agentic AI, Tool Use, Memory, MCP, Subagents, and Multi-Agent Systems with real projects (including building our own AI Agent), check out the [AI and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning) by Outcome School.
 
