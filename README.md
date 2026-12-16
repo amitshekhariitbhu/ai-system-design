@@ -1097,7 +1097,7 @@ But in AI, we deal with embeddings. An [**embedding**](https://outcomeschool.com
 
 When we want to find similar pieces of text, we cannot use SQL `WHERE`. We have to compute the similarity between two embeddings using a math formula like [**cosine similarity**](https://outcomeschool.com/blog/cosine-similarity) (which measures how close the two vectors point in the same direction) or **dot product** (which multiplies and sums the numbers in the two vectors). Both give a single similarity score we can sort by.
 
-A normal database is too slow for this. So we use a [**Vector Database**](https://outcomeschool.com/blog/how-does-a-vector-database-work).
+A normal database is too slow for this. So we use a [**Vector Database**](https://outcomeschool.com/blog/how-does-a-vector-database-work). We have a detailed blog on [Vector Database vs Relational Database](https://outcomeschool.com/blog/vector-database-vs-relational-database) that compares the two side by side.
 
 A Vector DB is specially built to:
 
