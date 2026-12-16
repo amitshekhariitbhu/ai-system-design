@@ -414,7 +414,7 @@ Most teams do not write the inference server from scratch. They use famous open-
 
 When we use OpenAI or Anthropic API, we are not running the inference server. We are calling their inference server over the internet.
 
-When we run our own LLM (like Llama or Mistral), we run vLLM or TGI on a GPU machine, and our backend calls this inference server.
+When we run our own LLM (like Llama or Mistral), we run vLLM or TGI on a GPU machine, and our backend calls this inference server. We have a detailed blog on [How to Deploy an LLM in Production?](https://outcomeschool.com/blog/llm-deployment-in-production) that explains how to self-host an LLM step by step.
 
 So the architecture looks like below:
 
