@@ -760,7 +760,7 @@ We pick the scaling strategy based on our model size and traffic:
 
 This is similar to regular auto scaling, but with one big difference.
 
-In regular auto scaling, we add a new EC2 instance (a virtual server on AWS) when CPU usage crosses a threshold. This takes 30 seconds to 2 minutes.
+In regular auto scaling, we add a new EC2 instance (a virtual server on AWS) when CPU usage crosses a threshold. This takes 30 seconds to 2 minutes. We have a detailed blog on [Docker vs Kubernetes](https://outcomeschool.com/blog/docker-vs-kubernetes) that explains how Kubernetes runs containers across many servers and scales them up and down based on the load.
 
 In AI, when we add a new inference server, the GPU has to load the model first. A 70B model can take anywhere from 1 to 10 minutes to load into GPU memory, depending on whether the weights live on local SSD, network storage, or remote object storage. So we cannot just spin up a new GPU when traffic suddenly spikes.
 
