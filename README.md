@@ -2370,7 +2370,7 @@ Tools like Mem0, Letta (formerly MemGPT), and Zep are built specifically to mana
 
 ## Multi-Agent Systems
 
-Sometimes a single agent is not enough. The task is too big, the system prompt grows too long, or the tool count becomes hard to manage. Then we move to a **[Multi-Agent System](https://outcomeschool.com/blog/multi-agent-systems)** - a group of LLM-driven agents, each with its own role, that work together on a shared task.
+Sometimes a single agent is not enough. The task is too big, the system prompt grows too long, or the tool count becomes hard to manage. Then we move to a **[Multi-Agent System](https://outcomeschool.com/blog/multi-agent-systems)** - a group of LLM-driven agents, each with its own role, that work together on a shared task. We have a detailed blog on [AI Agent vs Agentic AI](https://outcomeschool.com/blog/ai-agent-vs-agentic-ai) that explains when a single AI Agent is enough and when we need many agents working together.
 
 In simple words:
 
