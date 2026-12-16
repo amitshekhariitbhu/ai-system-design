@@ -1714,7 +1714,7 @@ Kafka shines when many independent consumers need to read the same stream of mes
 
 ## Rate Limiting in AI
 
-In regular APIs, we rate-limit by requests per second. Like 100 requests per minute per user.
+In regular APIs, we rate-limit by requests per second. Like 100 requests per minute per user. We have a detailed blog on [What is Rate Limiting in System Design?](https://outcomeschool.com/blog/rate-limiting) that explains the common rate limiting algorithms like token bucket and sliding window.
 
 In AI, this is not enough. Two requests can be very different in cost. One request can be 100 tokens, another can be 100,000 tokens.
 
