@@ -2118,7 +2118,7 @@ MCP was introduced by Anthropic in late 2024 and has since been adopted by OpenA
 
 MCP has two sides:
 
-- **MCP Server:** A small program that exposes a tool or a data source (a database, a file system, a Slack workspace, a GitHub repo) over the MCP protocol. Anyone can write one.
+- **MCP Server:** A small program that exposes a tool or a data source (a database, a file system, a Slack workspace, a GitHub repo) over the MCP protocol. Anyone can write one. We have a detailed blog on [What is an MCP Server and How Do You Build One?](https://outcomeschool.com/blog/mcp-server) that builds one step by step in Python.
 - **MCP Client:** Inside our AI application (or AI Gateway). It connects to one or more MCP servers and exposes their tools to the LLM in a uniform way.
 
 ```
