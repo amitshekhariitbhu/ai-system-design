@@ -2026,7 +2026,7 @@ Let me tabulate the differences between AI Orchestration and AI Agents for your 
 
 The common orchestration patterns are **Sequential** (step after step), **Parallel** (independent steps at the same time), **Conditional** (a branch based on the output), **Loop** (repeat until a check passes), and **Orchestrator-Worker** (one LLM splits the task and hands pieces to workers). A simple chain of steps like this is also called [Prompt Chaining](https://outcomeschool.com/blog/how-does-prompt-chaining-work), where the output of one prompt becomes the input of the next prompt.
 
-In real systems, we often use both together. We use AI Orchestration for the high-level flow, and an AI Agent inside one of the steps when that step is open-ended. **Start with a fixed workflow. Reach for an agent only when the steps cannot be known in advance.**
+In real systems, we often use both together. We use AI Orchestration for the high-level flow, and an AI Agent inside one of the steps when that step is open-ended. **Start with a fixed workflow. Reach for an agent only when the steps cannot be known in advance.** We have a detailed blog on [What is an Agentic Workflow? AI Agent vs Workflow Explained](https://outcomeschool.com/blog/agentic-workflow) that explains this in depth.
 
 ### Loop Engineering
 
