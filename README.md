@@ -865,7 +865,7 @@ Cache Miss (data not in cache, call the LLM and store)
    Client  <---  Server  <--------+
 ```
 
-The win from caching is the size of the gap between a cache hit and a cache miss. In AI, that gap is huge - a hit costs us a few milliseconds in Redis, a miss costs us a full LLM call (seconds and tokens).
+The win from caching is the size of the gap between a cache hit and a cache miss. In AI, that gap is huge - a hit costs us a few milliseconds in Redis, a miss costs us a full LLM call (seconds and tokens). We have a detailed blog on [How does Redis work?](https://outcomeschool.com/blog/redis) that explains why Redis is so fast.
 
 We have four major types of cache.
 
