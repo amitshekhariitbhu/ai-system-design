@@ -839,7 +839,7 @@ So in AI, the load balancer is much smarter than in regular system design.
 
 ## Caching in AI
 
-Caching in AI is much richer than caching in regular systems. The basic shape of any cache is the same. On every request, we check the cache first. If the data is there (a **cache hit**), we return it without calling the LLM. If not (a **cache miss**), we call the LLM, store the result in the cache, and return the answer.
+Caching in AI is much richer than caching in regular systems. The basic shape of any cache is the same. On every request, we check the cache first. If the data is there (a **cache hit**), we return it without calling the LLM. If not (a **cache miss**), we call the LLM, store the result in the cache, and return the answer. We have a detailed blog on [What is a CDN and How Does It Work?](https://outcomeschool.com/blog/content-delivery-network-cdn) that explains cache hits and cache misses in regular systems.
 
 ```
 Cache Hit (data already cached, skip the LLM)
