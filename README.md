@@ -3540,7 +3540,7 @@ Every LLM call has a timeout. If it takes too long, we kill it and either fail o
 
 ### Retries with Backoff
 
-On transient errors (rate limits, 5xx), we retry with exponential backoff.
+On transient errors (rate limits, 5xx), we retry with exponential backoff. When a provider is clearly down, a circuit breaker stops the calls for some time and fails fast, so that the retries do not add more load to a service that is already broken. We have a detailed blog on [What is the Circuit Breaker Pattern in Microservices?](https://outcomeschool.com/blog/circuit-breaker-pattern) that explains how it works.
 
 ### Fallback Models
 
