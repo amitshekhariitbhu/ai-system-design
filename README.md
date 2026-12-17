@@ -2569,7 +2569,7 @@ A modern AI System Design often uses both: MCP for the tools layer, A2A for the 
 +---------+           +---------+           +---------+
 ```
 
-Each agent uses MCP to talk to its own tools. The agents use A2A to talk to each other.
+Each agent uses MCP to talk to its own tools. The agents use A2A to talk to each other. We have a detailed blog on [MCP vs A2A](https://outcomeschool.com/blog/mcp-vs-a2a) that compares the two side by side.
 
 For most internal multi-agent systems (where all agents are in the same codebase), we do not need A2A. We need it when agents cross organizational or framework boundaries.
 
