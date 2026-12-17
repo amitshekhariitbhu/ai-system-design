@@ -960,6 +960,8 @@ What is actually stored is the KV Cache of that shared beginning, which is calle
 
 Both OpenAI and Anthropic support prompt caching. It can cut input cost by up to 90% and reduce TTFT massively. It makes our life easy.
 
+We can push this idea one step further. When all our knowledge is small enough to fit in the context window, we load all the documents once, save their KV Cache, and reuse it for every question without any retrieval step. This is called **CAG (Cache-Augmented Generation)**. We have a detailed blog on [RAG vs CAG](https://outcomeschool.com/blog/rag-vs-cag) that compares both approaches and shows when to use which one.
+
 ### Semantic Cache
 
 This is unique to AI.
