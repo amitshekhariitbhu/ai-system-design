@@ -758,7 +758,7 @@ We pick the scaling strategy based on our model size and traffic:
 
 ## Auto Scaling for AI
 
-This is similar to regular auto scaling, but with one big difference.
+This is similar to regular auto scaling, but with one big difference. We have a detailed blog on [What is Auto Scaling in System Design?](https://outcomeschool.com/blog/auto-scaling) that explains how regular auto scaling works step by step.
 
 In regular auto scaling, we add a new EC2 instance (a virtual server on AWS) when CPU usage crosses a threshold. This takes 30 seconds to 2 minutes. We have a detailed blog on [Docker vs Kubernetes](https://outcomeschool.com/blog/docker-vs-kubernetes) that explains how Kubernetes runs containers across many servers and scales them up and down based on the load.
 
