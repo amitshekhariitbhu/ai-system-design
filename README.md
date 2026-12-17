@@ -2198,7 +2198,7 @@ Let me tabulate the differences between Agent Skills and MCP for your better und
 | Needs a server running | No                                              | Yes                                          |
 | Best for               | Procedures, formats, style, checklists          | Databases, apps, live data, actions          |
 
-In real work, we use both together. MCP connects the agent to our issue tracker, and a Skill tells it how our team writes an issue. There is also a third piece built almost exactly like a Skill: [OKF (Open Knowledge Format)](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format), which writes down the knowledge about our data as a folder of plain markdown files, so any agent knows what our tables actually mean.
+In real work, we use both together. MCP connects the agent to our issue tracker, and a Skill tells it how our team writes an issue. We have a detailed blog on [MCP vs Agent Skills](https://outcomeschool.com/blog/mcp-vs-agent-skills) that builds the same task with both and explains when to use which one. There is also a third piece built almost exactly like a Skill: [OKF (Open Knowledge Format)](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format), which writes down the knowledge about our data as a folder of plain markdown files, so any agent knows what our tables actually mean.
 
 ## Structured Output
 
