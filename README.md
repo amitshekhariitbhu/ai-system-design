@@ -2162,6 +2162,8 @@ Without MCP, every team writes its own tool layer. With MCP:
 - We are building a small, single-purpose agent with one or two custom tools.
 - Our tools are tightly coupled to our business logic and not reusable.
 
+For a coding agent on a developer's machine, a popular CLI like `git` or `gh` is often enough, and it keeps the prompt small. We have a detailed blog on [MCP vs CLI](https://outcomeschool.com/blog/mcp-vs-cli) that explains when to use which one.
+
 MCP is now the default way to do tool calling in production AI systems. If we are designing a serious AI System Design problem in 2026, mentioning MCP is expected.
 
 **Note:** An MCP server is code that runs with real permissions. We must only connect to MCP servers we trust, give each server the smallest set of permissions it needs, and treat every tool result as untrusted text (we will see why in Prompt Injection). We have a detailed blog on [How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained](https://outcomeschool.com/blog/ai-agent-security) that explains tool poisoning, sandboxing, and least privilege for agents.
