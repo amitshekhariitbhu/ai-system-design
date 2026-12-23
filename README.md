@@ -708,7 +708,7 @@ This is the most common form of scaling. It works perfectly when the model fits 
 
 When the model does not fit in one GPU, we split the model itself across multiple GPUs.
 
-Example: Llama 70B in 16-bit precision needs around 140 GB. A single A100 has 80 GB. So we split the model across 2 A100s. Each GPU holds half of the model weights. When a forward pass happens, the GPUs talk to each other very fast over **NVLink** (a high-speed direct connection between NVIDIA GPUs that is much faster than going over a regular network) to compute the result.
+Example: Llama 70B in 16-bit precision needs around 140 GB. A single A100 has 80 GB. So we split the model across 2 A100s. Each GPU holds half of the model weights. When a forward pass happens, the GPUs talk to each other very fast over **NVLink** (a high-speed direct connection between NVIDIA GPUs that is much faster than going over a regular network) to compute the result. We have a detailed blog on [How Much GPU Memory Does a 70B Model Need?](https://outcomeschool.com/blog/gpu-memory-for-70b-model) that explains how to calculate this memory step by step.
 
 This is called **tensor parallelism** because we split the tensors (weight matrices) of the model across GPUs.
 
