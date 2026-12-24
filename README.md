@@ -3300,7 +3300,7 @@ Example: Llama 70B in 16-bit takes 140 GB. In 4-bit it takes only 35 GB. It now 
 
 Quantization also speeds up decode directly. Remember, decode is memory-bandwidth-bound. Smaller weights mean less data to move from memory for every token.
 
-Common quantization formats: INT8, FP8, AWQ, GPTQ, [GGUF](https://outcomeschool.com/blog/how-does-gguf-work).
+Common quantization formats: INT8, FP8, AWQ, GPTQ, [GGUF](https://outcomeschool.com/blog/how-does-gguf-work). We have a detailed blog on [Q4 vs Q5 vs Q8: Which Quantization Should You Use?](https://outcomeschool.com/blog/q4-vs-q5-vs-q8-quantization) that compares the common GGUF levels on size, quality, and speed.
 
 ### Continuous Batching
 
