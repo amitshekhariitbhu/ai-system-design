@@ -41,7 +41,7 @@
 
 ## I teach at Outcome School
 
-- [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning)
+- [AI Engineering and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning)
 
 ---
 
@@ -326,7 +326,7 @@ flowchart TD
 
 I am **Amit Shekhar**, Founder @ [Outcome School](https://outcomeschool.com), I have taught and mentored many developers, and their efforts landed them high-paying tech jobs, helped many tech companies in solving their unique problems, and created many open-source libraries being used by top companies. I am passionate about sharing knowledge through open-source, blogs, and videos.
 
-I teach [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning) at Outcome School.
+I teach [AI Engineering and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning) at Outcome School.
 
 Let's get started.
 
@@ -383,7 +383,7 @@ When we use an API like OpenAI, Anthropic, or Google, we send a prompt, and we g
 
 Examples of LLMs: GPT-5.5, Claude Opus 4.8, Gemini 3.5, Llama 4, Mistral.
 
-If we want to go deep into LLM internals - tokenization, positional encodings, Q/K/V matrices, attention, transformer architecture, KV Cache, Paged Attention, Mixture of Experts - the [AI and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning) by Outcome School covers all of these from scratch.
+If we want to go deep into LLM internals - tokenization, positional encodings, Q/K/V matrices, attention, transformer architecture, KV Cache, Paged Attention, Mixture of Experts - the [AI Engineering and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning) by Outcome School covers all of these from scratch.
 
 This is enough recap. Now, let's move to the actual System Design part.
 
@@ -1527,7 +1527,7 @@ Let me tabulate the differences between Vector RAG and Vectorless RAG for your b
 
 We must use **Vector RAG** for a very large number of short documents where speed and low cost matter, like a help center with a million articles. We must use **Vectorless RAG** for long, well structured documents where a wrong answer is expensive, like insurance policies, legal contracts, annual reports, and technical manuals. Many strong systems use both: a cheap vector or keyword search narrows millions of documents down to twenty, and then tree search finds the exact section inside those twenty.
 
-To learn RAG, Vector Databases, embeddings, and retrieval pipelines end to end with hands-on projects, check out the [AI and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning) by Outcome School.
+To learn RAG, Vector Databases, embeddings, and retrieval pipelines end to end with hands-on projects, check out the [AI Engineering and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning) by Outcome School.
 
 ## Context Window Management
 
@@ -1593,7 +1593,7 @@ Store the full history in a vector DB and only retrieve relevant parts when need
 
 Choosing the right strategy depends on the use case. For chat, summarization works well. For agents, compaction works well. For Q&A, hierarchical memory works well.
 
-To learn how to build an **AI Coding Agent from scratch** and implement different layers of compaction in it, check out the [AI and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning) by Outcome School.
+To learn how to build an **AI Coding Agent from scratch** and implement different layers of compaction in it, check out the [AI Engineering and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning) by Outcome School.
 
 ## Streaming Responses
 
@@ -2063,7 +2063,7 @@ Let me tabulate the differences between Loop Engineering and Graph Engineering f
 
 Frameworks like [LangGraph](https://outcomeschool.com/blog/how-does-langgraph-work) are built exactly on this idea. [LangChain](https://outcomeschool.com/blog/how-does-langchain-work) gives us the building blocks (prompts, chains, retrievers, and output parsers) to connect an LLM with our data and tools. We have a detailed blog on [LangChain vs LangGraph vs LangSmith](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith) that explains how these tools fit together.
 
-To learn AI Agents, Agentic AI, Tool Use, Memory, MCP, Subagents, and Multi-Agent Systems with real projects (including building our own AI Agent), check out the [AI and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning) by Outcome School.
+To learn AI Agents, Agentic AI, Tool Use, Memory, MCP, Subagents, and Multi-Agent Systems with real projects (including building our own AI Agent), check out the [AI Engineering and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning) by Outcome School.
 
 ## Tool Calling
 
@@ -3272,7 +3272,7 @@ For most apps, we do not need to fine-tune. Prompting plus RAG is enough. I pers
 
 A popular middle ground is **[LoRA (Low-Rank Adaptation)](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)**. Instead of fine-tuning all the weights of the model (which is expensive), LoRA freezes the original weights and trains only a small set of extra "adapter" weights on top. The adapters are tiny - sometimes less than 1% of the total model size. This makes fine-tuning much cheaper and faster, and we can keep multiple LoRA adapters for different tasks and swap them at inference time. Most production fine-tuning today uses LoRA or a variant like [QLoRA](https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora).
 
-To learn Fine-tuning, PEFT, LoRA, QLoRA, Quantization, Knowledge Distillation, and SLMs hands-on, check out the [AI and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning) by Outcome School.
+To learn Fine-tuning, PEFT, LoRA, QLoRA, Quantization, Knowledge Distillation, and SLMs hands-on, check out the [AI Engineering and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning) by Outcome School.
 
 ## Inference Optimization
 
@@ -4073,7 +4073,7 @@ Prepare yourself for AI Engineering Interview: [AI Engineering Interview Questio
 
 Learn AI Engineering step by step: [AI Engineering Course](https://github.com/amitshekhariitbhu/ai-engineering-course)
 
-Join the [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning) program at Outcome School to learn all of these in depth.
+Join the [AI Engineering and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning) program at Outcome School to learn all of these in depth.
 
 [**Read all of our high-quality blogs here.**](https://outcomeschool.com/blog)
 
