@@ -449,6 +449,8 @@ Rule of thumb:
 - Move to **TensorRT-LLM** only if we are NVIDIA-only and the extra speed is worth the lock-in.
 - Use **llama.cpp** when we want to run the model locally, on a single machine, or on the edge.
 
+If vLLM stops with an out-of-memory error, we have a detailed blog on [How Do You Fix CUDA Out of Memory in vLLM?](https://outcomeschool.com/blog/cuda-out-of-memory-in-vllm) that explains how to find the cause and fix it.
+
 Now, we know which inference engine to use based on our use case.
 
 ## AI Hardware: GPU, TPU, and LPU
