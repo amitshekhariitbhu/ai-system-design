@@ -3208,7 +3208,7 @@ Train users (with prompt instructions like "answer in 2 sentences") or hard limi
 
 ### 5. Self-host smaller models
 
-For high-volume low-difficulty tasks (like classification or summarization of short text), self-host a small model on our own GPU. The fixed GPU cost can be cheaper than per-token API cost at scale. We have a detailed blog on [Open-Source LLM vs Closed LLM](https://outcomeschool.com/blog/open-source-llm-vs-closed-llm) that explains when to run an open model on our own servers and when to use a closed model through an API.
+For high-volume low-difficulty tasks (like classification or summarization of short text), self-host a small model on our own GPU. The fixed GPU cost can be cheaper than per-token API cost at scale. We have a detailed blog on [Open-Source LLM vs Closed LLM](https://outcomeschool.com/blog/open-source-llm-vs-closed-llm) that explains when to run an open model on our own servers and when to use a closed model through an API. To find the number of requests where self-hosting becomes cheaper, we have a detailed blog on [Self-Hosted LLM vs API: When Does Self-Hosting Become Cheaper?](https://outcomeschool.com/blog/self-hosted-llm-vs-api) that explains the calculation step by step.
 
 ### 6. Batch inference
 
