@@ -2006,6 +2006,7 @@ AI Agents are powerful, but they fail in specific ways:
 - **Hallucinated actions.** Use native tool-use support from the LLM, and validate inputs before running the tool.
 - **Context overflow.** The conversation history grows too large to fit in the model's context window. Summarize older steps or drop stale observations.
 - **Premature stopping.** The agent gives up before finishing the task. Make the instructions clear about when the task is truly complete.
+- **Crash in the middle.** The server restarts during a long task, and the progress is lost. Save the result of every completed step, so that the agent continues from the last saved step. We have a detailed blog on [What is Durable Execution for AI Agents?](https://outcomeschool.com/blog/durable-execution-for-ai-agents) that explains how to do this.
 
 Production-grade AI Agents are mostly about handling these failure modes well. Getting a single demo to work is easy. Keeping it stable across thousands of varied real user requests is the hard part.
 
