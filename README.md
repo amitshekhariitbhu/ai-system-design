@@ -2220,7 +2220,7 @@ Example: We are building a resume parser. We want the LLM to read a resume and r
 
 If we just ask the LLM "give me JSON", sometimes it returns proper JSON, sometimes it adds extra text like "Sure, here is the JSON:", and sometimes it returns broken JSON.
 
-To fix this, modern APIs support **structured output** (also called JSON mode or [constrained decoding](https://outcomeschool.com/blog/constrained-decoding)):
+To fix this, modern APIs support **[structured output](https://outcomeschool.com/blog/structured-outputs-in-llms)** (also called JSON mode or [constrained decoding](https://outcomeschool.com/blog/constrained-decoding)):
 
 - We send the schema we want.
 - The inference server forces the model to output only valid JSON that matches the schema.
@@ -3934,7 +3934,7 @@ Let's recap what we have learned:
 - **[AI Agents](https://outcomeschool.com/blog/ai-agent)** are an LLM plus instructions plus tools plus memory plus a [loop](https://outcomeschool.com/blog/ai-agent-loop). The LLM recommends tools, and our code (the [harness](https://outcomeschool.com/blog/harness-engineering-in-ai)) calls them. Common patterns are [ReAct](https://outcomeschool.com/blog/react-agent), [Plan-and-Execute](https://outcomeschool.com/blog/plan-and-execute-agent), [Reflection](https://outcomeschool.com/blog/reflection-agent), [Agentic RAG](https://outcomeschool.com/blog/agentic-rag), and [computer-use agents](https://outcomeschool.com/blog/how-do-computer-use-agents-work).
 - **[AI Orchestration](https://outcomeschool.com/blog/ai-orchestration)** is a developer-defined flow, while an agent is an LLM-defined flow. [Loop Engineering](https://outcomeschool.com/blog/what-is-loop-engineering) designs the agent's loop, and [Graph Engineering](https://outcomeschool.com/blog/what-is-graph-engineering) designs the system as nodes and edges.
 - **[Tool Calling](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)** lets the LLM ask our code to run a function. **[MCP](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol)** is the universal standard for connecting AI applications to tools and data. **[Agent Skills](https://outcomeschool.com/blog/what-are-agent-skills)** give the agent our know-how through progressive disclosure.
-- **Structured Output** forces the LLM to return clean JSON that matches a schema, so the output is safe to use in the next step.
+- **[Structured Output](https://outcomeschool.com/blog/structured-outputs-in-llms)** forces the LLM to return clean JSON that matches a schema, so the output is safe to use in the next step.
 - **[Memory](https://outcomeschool.com/blog/ai-agent-memory)** has four layers: context window, short-term, long-term, and external knowledge. It uses four core operations: Write, Read, Update, Forget.
 - **[Multi-Agent Systems](https://outcomeschool.com/blog/multi-agent-systems)** are several agents with focused roles working together, resting on Specialization, Communication, and Coordination. [SubAgents](https://outcomeschool.com/blog/ai-subagents) keep the main context clean. **A2A** is the open standard for cross-vendor agent communication.
 - **[Multimodal Systems](https://outcomeschool.com/blog/multimodal-ai)** add image, audio, and video. **[Voice AI](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent)** streams STT -> LLM -> TTS with a tight latency budget and must handle barge-in. **Edge AI** runs small models on devices, often in a [hybrid with the cloud](https://outcomeschool.com/blog/cloud-vs-on-device-model-deployment).
