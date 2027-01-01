@@ -2789,7 +2789,7 @@ Voice AI is showing up in more and more products in 2026, from phone bots to liv
 
 Now, let's flip the picture. So far we have assumed the model runs in the cloud. But more and more apps run small models directly on the device - a phone, a laptop, a watch, a car. This is **Edge AI**.
 
-Examples: Apple Intelligence runs a small foundation model on-device for many features. Gemini Nano runs on Pixel phones. Llama 3.2 1B and 3B were specifically designed for edge.
+Examples: Apple Intelligence runs a small [foundation model](https://outcomeschool.com/blog/foundation-model) on-device for many features. Gemini Nano runs on Pixel phones. Llama 3.2 1B and 3B were specifically designed for edge.
 
 Why run on the device:
 
