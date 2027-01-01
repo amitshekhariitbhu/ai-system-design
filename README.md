@@ -3135,6 +3135,8 @@ There are four main types of AI Agent Evaluation:
 
 The key metrics we track are **Task Success Rate** (the most important one), **Tool Call Accuracy**, **Number of Steps per Task**, **Cost per Task**, **Latency per Task**, **Recovery Rate** (can the agent recover when a tool fails), **Safety Score**, and **Loop Detection**. A high success rate is useless if every task costs a lot of money or takes a very long time, so we must track all of these together.
 
+For coding agents, a widely used public benchmark is SWE-bench. We have a detailed blog on [What is SWE-bench and How Does It Work?](https://outcomeschool.com/blog/swe-bench) that explains how its tasks are built from real GitHub issues, how the tests decide pass or fail, and how to read a score.
+
 ## Prompt Management
 
 In AI, the prompt decides the behavior. A single word change in the prompt can shift the answer the model produces. So we must treat prompts the same way we treat code:
